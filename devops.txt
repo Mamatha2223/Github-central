@@ -1,3 +1,8 @@
+<<<<<<< HEAD
 welcome to devops,
 welcome to AWS
 both are free
+=======
+welcome to devops and aws
+this is uded by both branches
+>>>>>>> dev
